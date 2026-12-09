@@ -2,7 +2,7 @@
 
 **Computer Vision · Financial Time Series · Temporal Evaluation**
 
-![Python](https://img.shields.io/badge/Python-Data%20Science-3776AB) ![YOLO](https://img.shields.io/badge/YOLO-v8n%20%7C%2011n%20%7C%2026n-6945D0) ![Research](https://img.shields.io/badge/Research-ICDAM%202026-238636)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat&logo=yolo&logoColor=black) ![Research](https://img.shields.io/badge/Research-ICDAM%202026-238636)
 
 Can object detection identify classical reversal patterns in noisy financial charts? This collaborative research project combines candlestick prices and trading volume in a single image and benchmarks three lightweight YOLO architectures on Vietnamese equities.
 
